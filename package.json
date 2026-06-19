@@ -1,0 +1,32 @@
+{
+  "name": "surek-calcados",
+  "version": "1.0.0",
+  "description": "E-commerce premium para venda de calçados",
+  "main": "backend/src/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "concurrently \"cd backend && npm run build\" \"cd frontend && npm run build\"",
+    "start": "concurrently \"cd backend && npm start\" \"cd frontend && npm start\"",
+    "test": "concurrently \"cd backend && npm test\" \"cd frontend && npm test\"",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:build": "cd backend && npm run build",
+    "backend:start": "cd backend && npm start",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:start": "cd frontend && npm start"
+  },
+  "keywords": [
+    "ecommerce",
+    "calcados",
+    "sapatos",
+    "node",
+    "express",
+    "postgresql"
+  ],
+  "author": "Surek Team",
+  "license": "PROPRIETARY",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
